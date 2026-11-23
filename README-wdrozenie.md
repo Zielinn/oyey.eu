@@ -104,3 +104,15 @@ bo Apple wymaga ich w EULA linkowanej w App Store Connect oraz na ekranie zakupu
 Dokumenty prawne to profesjonalny wzór dopasowany do modelu Oyey (App Store + Apple IAP,
 brak konta, brak zbierania danych). **Wymagają końcowej weryfikacji prawnej / RODO przed publikacją.**
 Dla rynków CZ/DE/SK potrzebne będą tłumaczenia i lokalne wymogi (m.in. Impressum w Niemczech).
+
+## Wydanie 1.4.0 (gałąź `wydanie-1-4`, przygotowane 23.11.2026)
+- Polityka prywatności 1.6 (`privacy*.html`: statystyki PostHog w dwóch poziomach, czat „Napisz do Maćka”,
+  powiadomienia, kalendarz adwentowy, zaproszenia z kodem QR; kotwice `#s3a`, `#s7a`–`#s7d`),
+  regulamin 1.5 (`terms*.html`: subskrypcja roczna, Komplet, § 5a Prezenty `#adwent`, czat w § 9),
+  pomoc i usuwanie danych z czatem i statystykami. Daty wejścia w życie: 23.11.2026; jeśli wdrożenie
+  będzie później, popraw datę w czterech plikach (`Wersja 1.6 · …`, `Version 1.5 · …` itd.).
+- Strona główna „/” i `/pl/`: 15 gier, motyw świąteczny przez klasę `swieta` na `<body>` (CSS na końcu
+  `assets/css/style.css`, `?v=13`), grafiki w `assets/img/swieta/` (ikona świąteczna, kadry ze sklepu 1.4.0),
+  podgląd linków `assets/img/og-card-swieta.jpg`. Licznik odwiedzin i skrypty bez zmian.
+- Po 26.12: usuń sekcję `#swieta` i link „Święta”/„Christmas” w menu; po sezonie zdejmij klasę `swieta`
+  i wróć z `og-card-swieta.jpg` na `og-card.png` (także w `index-en.html`).

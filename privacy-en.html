@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — Oyey</title>
-  <meta name="description" content="Privacy policy for the Oyey app. The app requires no account, and the only data it sends serves to settle codes and creator referrals. Data processing in line with the GDPR.">
+  <meta name="description" content="Privacy policy 1.6 for the Oyey app: no account, usage statistics on two levels (extended only with consent), a chat with our team, the advent calendar and creator codes. Data processing in line with the GDPR.">
   <link rel="canonical" href="https://oyey.eu/privacy-en.html">
   <link rel="alternate" hreflang="pl" href="https://oyey.eu/privacy.html">
   <link rel="alternate" hreflang="en" href="https://oyey.eu/privacy-en.html">
@@ -15,14 +15,14 @@
   <meta property="og:locale:alternate" content="pl_PL">
   <meta property="og:url" content="https://oyey.eu/privacy-en.html">
   <meta property="og:title" content="Privacy Policy — Oyey">
-  <meta property="og:description" content="Privacy policy for the Oyey app. The app requires no account, and the only data it sends serves to settle codes and creator referrals. Data processing in line with the GDPR.">
+  <meta property="og:description" content="Privacy policy 1.6 for the Oyey app: no account, usage statistics on two levels (extended only with consent), a chat with our team, the advent calendar and creator codes. Data processing in line with the GDPR.">
   <meta property="og:image" content="https://oyey.eu/assets/img/og-card.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="The Oyey mascot — party games on your phone">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Privacy Policy — Oyey">
-  <meta name="twitter:description" content="Privacy policy for the Oyey app. The app requires no account, and the only data it sends serves to settle codes and creator referrals. Data processing in line with the GDPR.">
+  <meta name="twitter:description" content="Privacy policy 1.6 for the Oyey app: no account, usage statistics on two levels (extended only with consent), a chat with our team, the advent calendar and creator codes. Data processing in line with the GDPR.">
   <meta name="twitter:image" content="https://oyey.eu/assets/img/og-card.png">
   <meta name="twitter:image:alt" content="The Oyey mascot — party games on your phone">
   <link rel="icon" href="favicon.ico" sizes="any">
@@ -56,9 +56,9 @@
   </div>
 
   <main class="doc-body">
-    <p class="updated">Version 1.5 · Effective date: 9 November 2026</p>
+    <p class="updated">Version 1.6 · Effective date: 23 November 2026</p>
     <div class="note">
-      <strong>What changed in version 1.5.</strong> The oyey.eu website now has its own anonymous counter: it counts how many times the home page is opened and the App Store and Google Play buttons are clicked, separately for each of our links (e.g. the one on our TikTok profile). It does not record your IP address, sets no cookies and stores nothing in your browser (see <a href="#strona">section 8</a>). The Oyey app itself is not affected by this change.
+      <strong>What changed in version 1.6.</strong> From version 1.4.0 the app sends usage statistics to PostHog (servers in the EU) so we can see which games and screens work and which don't. Statistics have two levels: a basic level with no number at all and nothing stored on your phone, and an extended level with a random install number that is switched on only with your consent (<a href="#s3a">section 3a</a>). We added the “Message Maciek” chat (<a href="#s7a">section 7a</a>), notifications, including about advent calendar gifts and chat replies (<a href="#s7b">section 7b</a>), an advent calendar whose gifts stay on your phone (<a href="#s7c">section 7c</a>) and friend invites with a QR code (<a href="#s7d">section 7d</a>). The changes from version 1.5 (the oyey.eu visit counter) still apply.
     </div>
 
     <div class="toc">
@@ -66,11 +66,11 @@
       <ol>
         <li><a href="#administrator">Data controller</a></li>
         <li><a href="#zakres">Scope — the short version</a></li>
-        <li><a href="#dane">What data we process and why</a></li>
+        <li><a href="#dane">What data we process and why</a><ul><li><a href="#s3a">3a. Usage statistics (PostHog)</a></li></ul></li>
         <li><a href="#platnosci">Payments and subscriptions (Apple and Google)</a></li>
         <li><a href="#kody">Codes and the referral programme</a></li>
         <li><a href="#tworcy">Creators in the code programme</a></li>
-        <li><a href="#kontakt-support">Support contact and bug reports</a></li>
+        <li><a href="#kontakt-support">Support contact and bug reports</a><ul><li><a href="#s7a">7a. The “Message Maciek” chat</a></li><li><a href="#s7b">7b. Notifications</a></li><li><a href="#s7c">7c. Advent calendar and gifts</a></li><li><a href="#s7d">7d. Friend invites (QR code and link)</a></li></ul></li>
         <li><a href="#sdk">Third-party services and SDKs</a></li>
         <li><a href="#udostepnianie">Sharing of data</a></li>
         <li><a href="#okres">Retention periods</a></li>
@@ -96,21 +96,23 @@
     <h2 id="zakres">2. Scope — the short version</h2>
     <ul>
       <li><strong>The app requires no account and no sign-in.</strong></li>
-      <li>The app <strong>does not profile users</strong> and does no tracking whatsoever. It does not use location, the camera, the microphone, contacts, health data or advertising.</li>
+      <li>The app <strong>does not track you across other apps or websites</strong>, shows no ads and does not use location, the microphone, contacts or health data. It uses the camera or photo library only when you attach a photo in the chat yourself (<a href="#s7a">section 7a</a>). Usage statistics are described in <a href="#s3a">section 3a</a>: without consent they carry no number that would link your launches; with consent the app assigns a random install number.</li>
+      <li>The app sends <strong>usage statistics</strong> (e.g. “game opened”, “round played”, “purchase screen opened”) to <strong>PostHog in the European Union</strong>. They contain no names, card text or messages, no amounts, no transaction numbers and no IP address. At the <strong>basic level</strong> (no question asked) events from one launch are linked only by an identifier that disappears when the app closes, and nothing is stored on your phone. At the <strong>extended level</strong> (only with your consent) the app generates a random install number so we can see whether people come back. You can change your consent in Settings (“Help make Oyey better”) and turn all statistics off with the “Anonymous stats” switch (<a href="#s3a">section 3a</a>).</li>
+      <li>If you write to us through the <strong>“Message Maciek” chat</strong>, your message (and a photo, if you attach one) goes to the Oyey team. We store the thread on a server in the EU, and the team reads and replies via the Telegram messenger (<a href="#s7a">section 7a</a>). Replies come from people, not from AI.</li>
       <li>There is <strong>one exception</strong> to “we collect no data”: codes and creator referrals. If you claim a reward with a code (from a creator, a discount code or a gift) or — on Android — install the app from a creator's referral link, we record that referral and your later purchases in the app, so that we can settle the share owed to whoever gave you that code or link (see <a href="#kody">section 5</a>). On iOS they are tied together by an identifier assigned by Apple; on Android by an identifier our app itself attaches to the purchase (a hash of the creator's handle plus a random string generated once on that installation). Neither holds any of your details — but <strong>we do not call them anonymous</strong>, because they link the purchases of one account or one installation. <strong>Without a redeemed code and without an install from a creator's link we record nothing about your purchases.</strong></li>
-      <li>Once downloaded, the games run <strong>offline</strong>; content and settings (e.g. player names, spice level, choice of forfeits) are saved <strong>locally on your device</strong> and are never sent to us. On Android your crew, seen cards and settings may be included in your Google backup if you have it switched on in your phone — we have no access to it, and the code and referral data are never backed up.</li>
+      <li>Once downloaded, the games run <strong>offline</strong>. Player names, your nickname, faces, crews, crew progress, deck progress, advent calendar gifts and settings are stored <strong>locally on your device</strong> and are not sent to us. The app goes online only for the purposes described in this policy: payments (Apple, Google), usage statistics (<a href="#s3a">section 3a</a>), a chat with our team if you write to us yourself (<a href="#s7a">section 7a</a>), a chat reply (<a href="#s7b">section 7b</a>) and, on iPhone, a daily check for a new version (<a href="#s3a">section 3a</a>). On Android your crew, seen cards and settings may be included in your Google backup if you have it switched on in your phone — we have no access to it, and the code and referral data are never backed up.</li>
       <li>Payments and subscriptions are handled by <strong>Apple</strong> within the App Store and, in the Android version, by <strong>Google</strong> within Google Play. It is Apple or Google, not us, that processes transaction and payment data (see section 4).</li>
       <li>Apart from the technical data the oyey.eu website's providers see on every visit (see <a href="#dane">section 3</a>), we process personal data only when <strong>you contact us yourself</strong> (e.g. a support e-mail or a bug report) — in that case we process the data you send us (see section 7).</li>
       <li><strong>The oyey.eu website</strong> (not the app) has its own visit counter: it counts per day how many times the home page is opened and the store buttons are clicked, separately for each of our links. These are aggregate numbers only, with no IP address, no cookies and nothing stored in your browser, so they are not personal data (see <a href="#strona">section 8</a>).</li>
       <li>We separately process the data of <strong>creators</strong> who have joined the code programme and whom we pay a share — the only group whose full identification and payment details we hold (see <a href="#tworcy">section 6</a>). If you are a player, that section does not concern you.</li>
     </ul>
     <div class="note">
-      This policy matches the “App Privacy” label in the App Store. The app declares two data categories: <strong>Purchases → Purchase History</strong> and <strong>Identifiers → User ID</strong>, both as <strong>“Not Linked to You”</strong>, for <strong>App Functionality</strong>. This applies <strong>only</strong> to the code mechanism described in <a href="#kody">section 5</a>. The “Data Used to Track You” section is empty: we never combine this data with data from other apps, websites or data brokers.<br><br>
-      On Google Play this policy matches the “Data safety” form. There the app declares two categories: <strong>Financial info → Purchase history</strong> and <strong>Device or other IDs</strong> (the identifier the app attaches to a purchase), both as <strong>collected</strong> and <strong>not shared</strong>, for <strong>App functionality</strong>. Here too this applies <strong>only</strong> to the code and referral-link mechanism in <a href="#kody">section 5</a>; we never use this data for tracking or advertising.
+      This policy matches the “App Privacy” label in the App Store. The app declares: <strong>Purchases → Purchase History</strong> and <strong>Identifiers → User ID</strong> (the code mechanism, <a href="#kody">section 5</a>; App Functionality; Not Linked to You); <strong>Identifiers → Device ID</strong> (the random install number, consent only; Analytics; Linked to You); <strong>Usage Data → Product Interaction</strong> (statistics, <a href="#s3a">section 3a</a>; Analytics; Linked to You, because at the extended level the install number links events); <strong>User Content → Customer Support</strong> and <strong>Photos or Videos</strong> (chat, <a href="#s7a">section 7a</a>; App Functionality; Not Linked to You). In Apple's terms “Linked to You” means linked to the install number, not to your name, e‑mail or account: we have no such data. “Data Used to Track You” is empty: we do not combine data with data from other apps, websites or data brokers.<br><br>
+      On Google Play this policy matches the “Data safety” form. The app declares <strong>Financial info → Purchase history</strong> and <strong>Device or other IDs</strong> (the identifier the app adds to a purchase for codes and referral links, <a href="#kody">section 5</a>) for App functionality. The Android version that includes statistics and the chat also declares <strong>App activity → App interactions</strong> and the install number (Analytics, optional), <strong>Messages → Other in‑app messages</strong> and <strong>Photos</strong> (App functionality, optional). Data is not shared with other companies; PostHog, Cloudflare and Telegram process it on our behalf.
     </div>
 
     <h2 id="dane">3. What data we process and why</h2>
-    <p>Simply using the app (playing) means that <strong>we process no personal data at all</strong> on our servers. The table below covers the only situations in which data is processed — and shows who the controller is.</p>
+    <p>The game itself runs on your phone: we <strong>do not send</strong> names, cards or scores to any server. The table below covers every situation in which data leaves your device or reaches us, and shows who processes it.</p>
     <div class="table-scroll" tabindex="0">
     <table>
       <thead>
@@ -119,10 +121,52 @@
       <tbody>
         <tr>
           <td>Playing the game</td>
-          <td>No personal data. Settings and player names are stored locally on the device.</td>
+          <td>Names, faces, crews, progress and gifts stored locally on the device (<a href="#s7c">section 7c</a>).</td>
           <td>Running the app offline</td>
           <td>Not applicable (the data never leaves the device)</td>
           <td>Your device only</td>
+        </tr>
+        <tr>
+          <td>Statistics, basic level</td>
+          <td>In‑app events with app version, language, season, platform, plan type and install channel; a one‑launch identifier</td>
+          <td>Improving the app</td>
+          <td>Art. 6(1)(f) GDPR</td>
+          <td>Controller (Oyey) + PostHog (processor, EU), <a href="#s3a">section 3a</a></td>
+        </tr>
+        <tr>
+          <td>Statistics, extended level</td>
+          <td>As above + random install number, session, week of first launch and ranges of days and launches, country from region settings, crew size in ranges, default vibe, answer to “How did you hear about us?”</td>
+          <td>Seeing whether people return and how they move through the app</td>
+          <td>Consent: Art. 6(1)(a) GDPR, Art. 5(3) ePrivacy Directive (in Poland Art. 399(1) Electronic Communications Law)</td>
+          <td>As above</td>
+        </tr>
+        <tr>
+          <td>“Message Maciek” chat</td>
+          <td>Message text, optional photo, app language and version, system (iOS or Android), conversation identifier, on iPhone a push token</td>
+          <td>Replying to your message</td>
+          <td>Art. 6(1)(b) and (f) GDPR</td>
+          <td>Controller + Cloudflare (EU server) + Telegram, <a href="#s7a">section 7a</a></td>
+        </tr>
+        <tr>
+          <td>Chat reply notification</td>
+          <td>iPhone: Apple push token stored with the thread. Android: no token, the app checks for the reply itself</td>
+          <td>Delivering the notification</td>
+          <td>Art. 6(1)(b) GDPR</td>
+          <td>Controller + Apple (APNs), <a href="#s7b">section 7b</a></td>
+        </tr>
+        <tr>
+          <td>New version check (iPhone)</td>
+          <td>App identifier and store country (none of your data)</td>
+          <td>“A new version of Oyey is out” banner</td>
+          <td>Art. 6(1)(f) GDPR</td>
+          <td>Apple (public App Store catalogue)</td>
+        </tr>
+        <tr>
+          <td>Inviting friends (QR code, link)</td>
+          <td>None of your data: the QR code is made on your phone, the link carries only a fixed channel name</td>
+          <td>Recommending Oyey to friends</td>
+          <td>Not applicable</td>
+          <td>Your device; a visit to oyey.eu is counted by the site counter, <a href="#s7d">section 7d</a></td>
         </tr>
         <tr>
           <td>Purchase / subscription</td>
@@ -173,8 +217,20 @@
       <strong>Reporting bugs.</strong> The app does not automatically collect crash reports or diagnostic data — neither version contains a library that would send them. If something goes wrong, you may — voluntarily — send us a report by e-mail to <a href="mailto:oyey.games@gmail.com">oyey.games@gmail.com</a>. We then process only what you send us yourself. Any crash reports collected by your phone's operating system or by the store are governed by Apple's and Google's policies and by your device settings.
     </div>
 
+    <h2 id="s3a">3a. Usage statistics (PostHog)</h2>
+    <p><strong>Two levels.</strong> Statistics have a basic level that works without asking and an extended level that is switched on only with your consent. You give or refuse consent on the “Will you help us make Oyey better?” screen (on first launch, or once after an update) and can change it at any time in Settings: “Help make Oyey better”.</p>
+    <p><strong>Basic level (no consent).</strong> We send in‑app events (list below) together with: app version, app language, season (e.g. Christmas), platform (iOS or Android), plan type (free, single games, subscription, bundle, lifetime; no amounts) and install channel (e.g. App Store, Google Play or a test build). Events from one launch are linked by an identifier that exists only in memory and disappears when the app closes. The app does not store anything on your phone for these statistics. We do not create a person profile. Legal basis: our legitimate interest in improving the app (Art. 6(1)(f) GDPR); the data does not allow us to identify you (Art. 11 GDPR).</p>
+    <p><strong>Extended level (only with consent).</strong> The app generates a random install number (it does not come from your phone and is not an advertising identifier) and stores it on your phone together with the day of the first launch after consent and a launch counter. Events then also carry: the install number, a session identifier (one launch), the week of the first launch (e.g. “2026-W48”), the number of days since then and the launch number (only in ranges: days 0, 1, 2 to 3, 4 to 7, 8 to 14, 15 to 30, over 30; launches 1, 2, 3 to 5, 6 to 10, 11 or more), the country from your phone's region setting (e.g. “PL”, not your location and not your IP address), crew size in ranges, the default game vibe and your answer to “How did you hear about us?”. This shows us whether people come back, how they move through the app over several days and where they get stuck. Legal basis: your consent (Art. 6(1)(a) GDPR and Art. 5(3) of the ePrivacy Directive as implemented locally, in Poland Art. 399(1) of the Electronic Communications Law). PostHog then keeps a profile tied to the install number, without a name, e‑mail or any contact details.</p>
+    <p><strong>Withdrawing consent.</strong> In Settings, turn off “Help make Oyey better”. The app immediately deletes the install number and counters from your phone and discards events with the number that have not been sent yet. Only the basic level keeps working. Withdrawal does not affect the lawfulness of earlier processing. Data already sent with the install number is deleted automatically at the end of the retention period; once you withdraw, the number is gone from your phone, so we can no longer link that data to you (Art. 11 GDPR).</p>
+    <p><strong>Turning everything off.</strong> Settings → “Anonymous stats”: the app then sends no events at all, discards waiting ones and also withdraws consent to the extended level. This is also an objection (Art. 21 GDPR).</p>
+    <p><strong>The consent answer itself.</strong> Your answer (“yes” or “no” and where: first launch, update, Settings) is always sent at the basic level, without the install number, so we know how the question performs.</p>
+    <p><strong>What we never collect (at any level).</strong> Player names and nicknames, faces, card text and messages, typed searches, amounts, Apple and Google transaction identifiers, IP address, location, phone model and OS version, advertising identifier (IDFA, AAID), identifier for vendor (IDFV), age, the exact number of players, the exact install date or the exact number of launches. We do not track you across other apps and we do not sell data.</p>
+    <p><strong>Events (both levels).</strong> App launch, home screen, games and shelves, welcome steps, choice of vibe and number of players (also in the lobby), the “Let's go Wild” choice in a game with only Wild cards, round start and end (duration in ranges; in Impostor also Party mode yes or no and the number of impostors in ranges 1, 2, 3 or more, or “random”), end of the free version, the purchase screen, chosen plan and purchase result (no amount), code redemption (no code), card report (no text), search (number of results only), chat (no content), notifications, review request, “Invite friends” (opened and how: QR code, link, copy), restore purchases, “How to play”, the advent calendar (box opened, prize, ticket, bonus), crew levels and records, Christmas packs, random penalty, “Who starts?”, theme, icon and sound changes (a name from the app's list), the consent answer and the “New version” banner (shown, opened, closed).</p>
+    <p><strong>Who processes it and for how long.</strong> PostHog Inc. as our processor, PostHog EU Cloud (Frankfurt), with IP discarding enabled. Statistics are sent as a plain encrypted HTTPS request, without the PostHog library in the app. Data is kept for 12 months, then deleted.</p>
+    <p><strong>Checking for a new version (iPhone).</strong> Once a day the app asks the public App Store catalogue for the latest version number (the request contains only the app identifier and the store country, none of your data) and stores the date of the last check on your phone so it does not ask more often.</p>
+
     <h2 id="platnosci">4. Payments and subscriptions (Apple and Google)</h2>
-    <p>In the iOS version, all in-app purchases (the monthly subscription, “Everything Forever”, a single game, as well as the game bundles and the weekly subscription sold earlier) are processed through <strong>Apple In-App Purchase</strong>. This means that:</p>
+    <p>In the iOS version, all in-app purchases (the yearly subscription, the monthly subscription and the Complete Set, as well as “Everything Forever”, single games, the game bundles and the weekly subscription sold earlier) are processed through <strong>Apple In-App Purchase</strong>. This means that:</p>
     <ul>
       <li>billing runs through your <strong>Apple ID</strong> account;</li>
       <li>we <strong>neither see nor store</strong> your card details or full billing data — they are processed by Apple as the payment service provider;</li>
@@ -234,16 +290,37 @@
     <p>When you e-mail us (support, a question, a complaint, a bug report), we process your e-mail address and the content of your message — solely in order to reply and handle the matter. Providing this data is voluntary, but necessary for us to be able to get back to you.</p>
     <p>We handle correspondence using e-mail provided by <strong>Google (Gmail)</strong>. We keep your e-mail for as long as it is needed to handle the matter and for the limitation period for any potential claims.</p>
 
+    <p>You can also write to us in the app, through the “Message Maciek” chat; its rules are in <a href="#s7a">section 7a</a>.</p>
+
+    <h2 id="s7a">7a. The “Message Maciek” chat</h2>
+    <p><strong>What happens to your message.</strong> The chat is in the app's Settings. When you send your first message, the app generates a conversation identifier (not before). The message (text up to 2000 characters, optionally one photo that the app downsizes and strips of metadata including location), the app language, its version and the system (iOS or Android) go to our server and from there to the Oyey team via the Telegram messenger, where we read and reply. Replies come from people on the team, not from AI. The reply comes back into the app.</p>
+    <p><strong>Where and how long.</strong> The thread (message and reply text, a “photo attached” flag, dates, app language and version, on iPhone the push token) is stored on a Cloudflare server in the EU jurisdiction for 12 months after the last message and is then deleted automatically. We do not keep photos on our server: they go only to Telegram. A copy of messages and photos remains in the team's Telegram chat; we delete it manually no later than 12 months after the last message, or immediately on request. We do not store your IP address: to protect the chat from message floods we keep only a one‑way hash of it (changed every hour) for at most 2 hours, from which the address cannot be recovered or linked to a conversation. We do not store device data.</p>
+    <p><strong>Deleting.</strong> In the chat: “…” menu → “Delete conversation” deletes the thread from your phone and our server immediately, and the team gets a request to delete the Telegram copy.</p>
+    <p><strong>Legal basis and processors.</strong> Replying to a message you chose to send (Art. 6(1)(b) and (f) GDPR). Processors: Cloudflare, Inc. (server and database in the EU) and Telegram (the team's messenger; Telegram also stores data outside the EEA). Please don't write anything you don't want to share with us, or anyone else's data. The chat is not for purchases or payment complaints (those are handled by Apple or Google).</p>
+
+    <h2 id="s7b">7b. Notifications</h2>
+    <p><strong>Always with your consent.</strong> The app sends notifications only if you allow them (the iOS or Android system prompt). You can turn them off in the app's Settings or in your phone's settings. We never send reminders just to play.</p>
+    <p><strong>Notifications scheduled on your phone.</strong> One about new games after you update to a version that brings them; seasonal events that are really in the app on that day (e.g. December 6, December 20, December 31), at most 45 days ahead; in December a daily reminder about the advent calendar gift, only if you agree after opening your first gift, and not on a day whose gift is already open. These are scheduled by your phone itself: they send us nothing and we know nothing about them. If a notification ever announces a store promotion, it will reach only people who turned notifications on, and they can turn it off the same way.</p>
+    <p><strong>Chat reply notification.</strong> On iPhone: if you write to Maciek and allow notifications, the app gives us your Apple push token, which we store with the thread to tell you about a reply via the Apple Push Notification service (APNs). The token is deleted with the thread (<a href="#s7a">section 7a</a>). On Android the app hands over no token: every now and then it asks our server whether there is a reply in your thread and shows a notification from your phone.</p>
+
+    <h2 id="s7c">7c. Advent calendar and gifts</h2>
+    <p>From December 1 to 24 (late boxes claimable until December 26) the app gives free gifts for opening calendar boxes: themes, icons, faces, sounds, card packs, features, game tickets and one game forever. The calendar counts days by your phone's date and stores gifts locally on your device. We do not send them to a server or link them to your Apple or Google account, so they do not move to another phone, do not come back with “Restore Purchases” and disappear when you uninstall the app. Statistics (<a href="#s3a">section 3a</a>) receive only the fact that a box was opened and the type of reward. The gift rules are in the <a href="terms-en.html#adwent">Terms, § 5a</a>.</p>
+
+    <h2 id="s7d">7d. Friend invites (QR code and link)</h2>
+    <p>The “Invite friends” screen shows a QR code and lets you send or copy a link to <code>oyey.eu</code>. The QR code is generated on your phone, without going online. The link and the QR code carry only a fixed channel name (<code>?ct=invite_qr</code> or <code>?ct=invite_link</code>), the same for everyone: they contain no name, nickname, install number or anything else that would show who is inviting. You send the message with the link yourself, with an app of your choice; we see neither the message nor the recipient. When someone opens the link, the oyey.eu website counts it in its aggregate visit counter like any other visit from our links (<a href="#strona">section 8</a>), and the app's statistics receive only the fact that the invite screen was opened and how the link was shared.</p>
+
     <h2 id="sdk">8. Third-party services and SDKs</h2>
-    <p>To the best of our knowledge as at the date of publication, the app <strong>does not use</strong> any third-party analytics, advertising or tracking tools (e.g. Google Analytics, Firebase, PostHog, ad networks, pixels). In particular:</p>
+    <p>Apart from the store, the app connects to three addresses: <code>eu.i.posthog.com</code> (statistics, <a href="#s3a">section 3a</a>), <code>oyey-maciek.oyey-notifications.workers.dev</code> (chat, <a href="#s7a">section 7a</a>; only when you use it) and, on iPhone, the public App Store catalogue <code>itunes.apple.com</code> (new version check). It contains no third‑party advertising or analytics SDKs (e.g. Google Analytics, Firebase, ad networks, pixels): statistics are sent as a plain HTTPS request, without the PostHog library. Chat reply notifications on iPhone are delivered by Apple (APNs). In particular:</p>
     <ul>
       <li>we do not use tracking for advertising purposes (App Tracking Transparency / IDFA on iOS, the advertising ID on Android);</li>
       <li>we do not use advertising SDKs;</li>
       <li>we do not use AI/ML solutions that process your data;</li>
       <li>we do not embed cookies or similar technologies for marketing purposes.</li>
     </ul>
-    <p>The Android version contains Google Play libraries: for payments (Play Billing), for reading the link the app was installed from (Install Referrer) and for the rating prompt (In-App Review). That is Google's code — it may send Google technical data about its own operation in line with the Google Privacy Policy. Apart from those libraries the app has no code that connects to the internet, and it asks for no permission that requires your consent (location, contacts, camera and so on). The rating prompt is a Play Store dialog: Google displays and handles it as the operator of the Play Store, and we receive no data from it.</p>
+    <p>The Android version contains Google Play libraries: for payments (Play Billing), for reading the link the app was installed from (Install Referrer) and for the rating prompt (In-App Review). That is Google's code — it may send Google technical data about its own operation in line with the Google Privacy Policy. Apart from those libraries the app goes online only for the purposes in this policy (statistics, chat). It asks only for permission to send notifications (from Android 13); it does not ask for location, contacts or the camera, and you pick a chat photo with the system photo picker. The rating prompt is a Play Store dialog: Google displays and handles it as the operator of the Play Store, and we receive no data from it.</p>
     <p>The third parties involved in the operation of the service are <strong>Apple</strong> (app distribution and payments), <strong>Google</strong> — as the operator of <strong>Google Play</strong> (distribution of the Android version, payments, the referral link, the in-app rating prompt), as the provider of <strong>Google Cloud</strong> (the Pub/Sub service through which we receive Google Play's transaction notifications) and as our e-mail provider <strong>Gmail</strong> (handling contact), <strong>Cloudflare</strong>, which hosts the endpoint that receives Apple's transaction notifications (see <a href="#kody">section 5</a>) and the visit counter for this website (below), and <strong>GitHub (GitHub Pages)</strong> and <strong>Fastly</strong>, which host and deliver this website. Cloudflare does not store those notifications; on our behalf it stores only the aggregate visit counters described below. The website has no forms, sets no cookies and uses no third-party analytics tools — GitHub and Fastly process only the technical data inherent in serving a page (IP address, browser type, the address of the file requested) and their own server logs.</p>
+    <p>From version 1.4.0 they are joined by <strong>PostHog</strong> (PostHog Inc., PostHog EU Cloud servers in Frankfurt) as the processor of usage statistics (<a href="#s3a">section 3a</a>), <strong>Cloudflare</strong> also as the provider of the chat server and database in the EU jurisdiction (<a href="#s7a">section 7a</a>), and <strong>Telegram</strong> as the messenger in which the team reads and answers chat messages.</p>
+
     <p id="strona"><strong>The oyey.eu visit counter.</strong> The home page (<code>oyey.eu</code> and <code>oyey.eu/pl/</code>) has its own simple counter. When you open it, click an App Store or Google Play button (including “Download” in the menu and the corner mascot and its speech bubble) or click “Copy page link” in the box the page shows inside an app's built-in browser (e.g. TikTok, Instagram), your browser sends a short message to our endpoint on Cloudflare's infrastructure. The content of the message is only: the type of event (visit, App Store, Google Play, link copied), the tag of the link the visit came from (e.g. <code>?ct=tiktok_pl</code> in the link on our TikTok profile) and the language of the page. Like any request on the internet, it also carries standard browser headers (such as the oyey.eu address it was sent from, the browser language and the User-Agent); the endpoint only checks that the request came from oyey.eu, and of the other headers it reads only the User-Agent. From the User-Agent header, which says what browser was used, the endpoint also works out the type of device (iPhone, Android or computer) and whether the page was opened in an app's built-in browser; it does not store the header itself. It then adds one to an aggregate counter for that day and that combination, e.g. “9 November, link tiktok_pl, visit, Polish page, iPhone, built-in browser: 14”. We store only numbers like these: no IP address, no User-Agent header, no time of the visit and no identifier of any kind, so the counters cannot tell one person from another or show who you are; they are not personal data. We assign link tags to channels (a profile, a video, a campaign), never to individual people. The counter sets no cookies and stores nothing in your browser. For the duration of a visit the website itself keeps only three small things it needs to work in the browser tab's memory (sessionStorage, cleared when the tab is closed): the link tag (to pass it on to the App Store and Google Play), the language of the visit and whether you closed the corner mascot. The counter neither reads nor writes that storage: it takes the link tag only from the address of the page you opened. As with any connection on the internet, Cloudflare, as the infrastructure provider, sees your IP address in order to handle and secure the request; our code neither reads nor stores it. We keep the counters in our database for 24 months and then delete them. The database provider (Cloudflare) automatically keeps a history of database changes for at most 30 days so it can be restored after a failure; we do not use it for analysis. We use them only to see which of our links and channels bring people to the website and to the stores; they cannot be tied to any particular person or to their purchases.</p>
 
     <h2 id="udostepnianie">9. Sharing of data</h2>
@@ -253,11 +330,16 @@
       <li><strong>Google (Google Play, Google Cloud)</strong> — for distribution of the Android version, payment handling and transaction notifications (Pub/Sub);</li>
       <li><strong>Google (Gmail)</strong> — as our e-mail provider, if you contact us;</li>
       <li><strong>Cloudflare</strong> — as the infrastructure provider for the endpoint that receives Apple's transaction notifications (it does not store them) and for the oyey.eu visit counter (on our behalf it stores only aggregate counters, with no IP address, see <a href="#strona">section 8</a>);</li>
+      <li><strong>PostHog</strong> — as the processor of the app's usage statistics (servers in the EU, <a href="#s3a">section 3a</a>);</li>
+      <li><strong>Cloudflare</strong> — also as the provider of the “Message Maciek” chat server (EU jurisdiction), and <strong>Telegram</strong> as the team's messenger in which we read chat messages (<a href="#s7a">section 7a</a>);</li>
+      <li><strong>Apple (APNs)</strong> — for delivering the chat reply notification on iPhone (<a href="#s7b">section 7b</a>);</li>
       <li><strong>GitHub (GitHub Pages)</strong> and <strong>Fastly</strong> — as the hosting and content delivery providers for this website, limited to the technical data inherent in serving it;</li>
       <li><strong>the bank</strong> holding our account and <strong>our accounting firm</strong> — solely for payouts and settlements with creators (see <a href="#tworcy">section 6</a>);</li>
       <li>competent authorities — only where required by law.</li>
     </ul>
     <p>Using the services of Apple, Google (including Google Play and Google Cloud), Cloudflare, GitHub and Fastly may involve transfers of data outside the European Economic Area (including to the USA). All of these providers state that they apply the transfer mechanisms provided for in the GDPR. <strong>Apple relies on the standard contractual clauses (SCC)</strong> approved by the European Commission for transfers out of the EEA and is <strong>not</strong> on the list of participants in the EU–U.S. Data Privacy Framework. <strong>Google, Cloudflare, GitHub and Fastly</strong> are participants in that framework and additionally rely on SCCs. Details in the privacy policies of <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a>, <a href="https://www.cloudflare.com/trust-hub/gdpr/" target="_blank" rel="noopener">Cloudflare</a>, <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub</a> and <a href="https://www.fastly.com/data-privacy-framework" target="_blank" rel="noopener">Fastly</a>. The current status of any participant can be checked on the <a href="https://www.dataprivacyframework.gov/list" target="_blank" rel="noopener">programme's list</a>.</p>
+
+    <p>App statistics are stored in the EU (PostHog EU Cloud, Frankfurt), and PostHog Inc., as a US company, applies the standard contractual clauses (SCC) of its data processing agreement with us. Chat messages and photos also reach Telegram, which stores data outside the EEA as well; that is why we ask you not to write anything in the chat that you don't want to share with us.</p>
 
     <h2 id="okres">10. Retention periods</h2>
     <ul>
@@ -267,24 +349,31 @@
       <li>Code programme data (see <a href="#kody">section 5</a>) — 12 months from redemption or from the install from a creator's link, and for accounting purposes 5 years from the end of the tax year.</li>
       <li>Creators' data in the code programme (see <a href="#tworcy">section 6</a>) — for the duration of the cooperation, and data in accounting documents 5 years from the end of the tax year.</li>
       <li>oyey.eu visit counters (see <a href="#strona">section 8</a>) — kept in the database for 24 months from the day they relate to, then deleted (Cloudflare's history of database changes is gone at most 30 days later). They are aggregate numbers, not personal data; daily summaries containing only the numbers may stay in our notes longer.</li>
+      <li>Statistics (<a href="#s3a">section 3a</a>) — 12 months in PostHog; on your phone the install number, the first launch day after consent and the launch counter only with consent, until you withdraw it or uninstall; the date of the last version check until you uninstall.</li>
+      <li>Chat (<a href="#s7a">section 7a</a>) — 12 months after the last message on our server, or until you delete the conversation; the Telegram copy at most 12 months after the last message; photos on your phone until you delete the conversation or the app.</li>
+      <li>Advent gifts (<a href="#s7c">section 7c</a>) — on your phone until you uninstall the app or clear its data.</li>
     </ul>
 
     <h2 id="prawa">11. Your rights (GDPR)</h2>
-    <p>To the extent that we process your data (when you contact us, when you have redeemed a code or installed the app from a creator's link — see <a href="#kody">section 5</a> — or when you are a creator in the code programme, see <a href="#tworcy">section 6</a>), you have the right to: access your data, rectify it, erase it, restrict processing, data portability, object to processing and — where processing is based on consent — withdraw that consent.</p>
+    <p>To the extent that we process your data (when you contact us, including through the in‑app chat, when you have agreed to extended statistics, when you have redeemed a code or installed the app from a creator's link — see <a href="#kody">section 5</a> — or when you are a creator in the code programme, see <a href="#tworcy">section 6</a>), you have the right to: access your data, rectify it, erase it, restrict processing, data portability, object to processing and — where processing is based on consent — withdraw that consent.</p>
     <p>You also have the right to lodge a complaint with the supervisory authority: the <strong>President of the Personal Data Protection Office (PUODO)</strong>, ul. Stawki 2, 00-193 Warsaw, Poland.</p>
     <p>To exercise your rights, write to <a href="mailto:oyey.games@gmail.com">oyey.games@gmail.com</a>. If the matter concerns code programme data, include the <strong>purchase date, the amount and currency, the name of the product and the country of your App Store or Play Store</strong> (easiest: forward the receipt from Apple or the order confirmation from Google Play; on Android the order number speeds things up). Without that it is hard for us to find the records, because we run no accounts and our register holds neither your name nor your e-mail address. Step-by-step instructions: <a href="data-deletion-en.html">Data deletion</a>.</p>
 
     <h2 id="zgoda">12. Withdrawing consent</h2>
-    <p>The app <strong>does not operate on the basis of consent</strong>: code programme data is processed on the basis of legitimate interest and accounting obligations rather than consent (see <a href="#kody">section 5</a>), and you may object to that processing. If features requiring consent appear in the future (e.g. a marketing newsletter), you will be able to withdraw your consent at any time — without affecting the lawfulness of processing carried out before the withdrawal — by writing to <a href="mailto:oyey.games@gmail.com">oyey.games@gmail.com</a> or using the relevant option in the message or in the app.</p>
+    <p>Two things rely on consent: <strong>extended statistics</strong> with the install number (<a href="#s3a">section 3a</a>) and <strong>notifications</strong> (<a href="#s7b">section 7b</a>). You can withdraw consent to extended statistics in Settings (“Help make Oyey better”) as easily as you gave it; the install number is deleted from your phone at once. Notification consent is withdrawn in your phone's settings or in the app's Settings. Withdrawal does not affect the lawfulness of processing carried out before it.</p>
+    <p>Everything else (basic statistics, the chat, the code programme) relies on contract or legitimate interest and accounting obligations, not consent, and you can object to it. You can switch basic statistics off at any time with the “Anonymous stats” switch. Questions: <a href="mailto:oyey.games@gmail.com">oyey.games@gmail.com</a>.</p>
 
     <h2 id="usuwanie">13. Deleting data and accounts</h2>
     <p>The app <strong>does not allow you to create an account</strong>, so there is no account to delete. To remove data stored locally, simply clear the app’s data or uninstall it (on Android: phone settings → Apps → Oyey → Clear data; your Google backup may restore your crew, seen cards and settings, never the code or referral data). To have the e-mail correspondence you sent us deleted, write to <a href="mailto:oyey.games@gmail.com">oyey.games@gmail.com</a>. If you claimed a reward with a code or installed the app from a creator's link, you can use the same address to request deletion of the code programme settlement data, giving the date and amount of the purchase and the country of the store, and on Android ideally the Google Play order number (see <a href="#kody">section 5</a>). Details: <a href="data-deletion-en.html">Data deletion</a>.</p>
 
+    <p><strong>Chat:</strong> “Delete conversation” in the chat's “…” menu deletes the thread immediately; you can also email <a href="mailto:oyey.games@gmail.com">oyey.games@gmail.com</a>. <strong>Statistics:</strong> at the basic level there is nothing that would let us find your events. At the extended level withdrawing consent deletes the number from your phone; events already sent are deleted automatically after 12 months. <strong>Advent gifts</strong> exist only on your phone and disappear with the app's data.</p>
+
     <h2 id="wiek">14. Age of users</h2>
-    <p>The app is intended solely for <strong>adults (18+)</strong> and that is how we target it in both stores. In the App Store it carries the 18+ age rating under Apple's system. On Google Play age ratings are assigned by independent rating authorities (PEGI in most of Europe, USK in Germany) based on the IARC questionnaire we complete; the rating may differ between countries and is shown on the app's page in the Play Store. Whatever the store rating, the app is intended solely for adults. Inside the app you can additionally switch off the most explicit cards with the “18+ cards” toggle in settings. The app is not directed at minors and we do not knowingly collect their data.</p>
+    <p>The app is intended solely for <strong>adults (18+)</strong> and that is how we target it in both stores. In the App Store it carries the 18+ age rating under Apple's system. On Google Play age ratings are assigned by independent rating authorities (PEGI in most of Europe, USK in Germany) based on the IARC questionnaire we complete; the rating may differ between countries and is shown on the app's page in the Play Store. Whatever the store rating, the app is intended solely for adults. The boldest cards appear only in the Wild vibe, where the app says they are for adults. The app is not directed at minors and we do not knowingly collect their data.</p>
 
     <h2 id="zmiany">15. Changes to this policy</h2>
     <p>We may update this policy (e.g. when the app’s features or our providers change). The current version is published at <a href="https://oyey.eu/privacy-en.html">https://oyey.eu/privacy-en.html</a> together with its effective date. We will flag any material changes in the app or on the website.</p>
+    <p><strong>Version history.</strong> 1.6 of 23 November 2026: usage statistics, the “Message Maciek” chat, notifications, the advent calendar, invites with a QR code. 1.5 of 9 November 2026: the oyey.eu visit counter.</p>
   </main>
 
   <footer class="footer">
