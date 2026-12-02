@@ -1,0 +1,45 @@
+/* Strona zaproszenia od znajomego: /z/ (EN) i /pl/z/ (PL), od 1.4.1.
+   Ładowana PO style.css; tylko elementy tej strony (przedrostek zap-). */
+
+.zap{min-height:100vh;display:flex;flex-direction:column;}
+.zap-hero{flex:1;color:#fff;padding:108px 0 56px;
+  background:radial-gradient(520px 300px at 85% 0%,rgba(246,39,101,.35),transparent 65%),
+             radial-gradient(520px 320px at 0% 100%,rgba(247,182,23,.18),transparent 65%),
+             linear-gradient(158deg,#5f1c96,#280a41);}
+.zap-wnetrze{max-width:560px;margin:0 auto;padding:0 18px;text-align:center;}
+.zap-maskotka{width:112px;height:auto;margin:0 auto 10px;filter:drop-shadow(0 12px 22px rgba(0,0,0,.35));}
+.zap-hero h1{color:#fff;font-size:clamp(1.9rem,6.2vw,2.7rem);margin-bottom:.35em;}
+.zap-lead{color:#eadcff;font-size:1.08rem;margin:0 auto 26px;max-width:42ch;}
+
+.zap-tablica{background:var(--cream);color:var(--purple-deep);border-radius:24px;padding:18px 16px 20px;
+  margin:0 auto 26px;max-width:360px;box-shadow:0 18px 40px rgba(8,2,18,.35);}
+.zap-etykieta{display:block;font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pink);}
+.zap-kod{display:block;font-family:'Baloo 2',system-ui,sans-serif;font-weight:800;line-height:1.1;
+  font-size:clamp(2.4rem,13vw,3.6rem);letter-spacing:.14em;margin:4px 0 0 .14em;user-select:all;}
+
+.zap-kroki{list-style:none;padding:0;margin:0 auto 18px;max-width:440px;text-align:left;}
+.zap-kroki li{display:flex;gap:14px;align-items:flex-start;margin:0 0 18px;}
+.zap-kroki .zap-nr{flex:none;width:32px;height:32px;border-radius:50%;background:var(--yellow);color:var(--purple-deep);
+  font-family:'Baloo 2',sans-serif;font-weight:800;display:grid;place-items:center;margin-top:2px;}
+.zap-kroki p{margin:0 0 10px;color:#f2e9fb;}
+.zap-kroki .btns{justify-content:flex-start;}
+
+.zap-hero .btn--jasny{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5);}
+.zap-hero .btn--jasny:hover{background:rgba(255,255,255,.12);}
+.zap-hero .btn--yellow{box-shadow:0 10px 22px rgba(247,182,23,.35);}
+
+.zap-qr{width:min(240px,70vw);margin:4px auto 16px;border-radius:18px;overflow:hidden;
+  box-shadow:0 18px 40px rgba(8,2,18,.35);background:var(--cream);}
+.zap-qr svg{display:block;width:100%;height:auto;}
+
+.zap-uwaga{color:#cdbce4;font-size:.92rem;margin:6px auto 0;max-width:44ch;}
+.zap-uwaga strong{color:#fff;}
+.zap-skopiowano{color:var(--yellow);font-weight:800;}
+
+.zap .footer{padding:26px 0 22px;}
+.zap .footer__legal{margin-top:0;padding-top:0;border:0;}
+
+@media (max-width:520px){
+  .zap-hero{padding-top:96px;}
+  .zap-kroki .btns{flex-direction:column;align-items:flex-start;}
+}

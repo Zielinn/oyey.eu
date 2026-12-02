@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zaproszenie do Oyey</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Ktoś z ekipy zaprasza Cię do Oyey. Pobierz aplikację z kodem znajomego i zagraj pierwszą rundę.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Oyey">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:url" content="https://oyey.eu/pl/z/">
+  <meta property="og:title" content="Ktoś z ekipy zaprasza Cię do Oyey">
+  <meta property="og:description" content="Karciane gry na domówkę, randkę i rodzinny stół. Pobierz Oyey z kodem znajomego.">
+  <meta property="og:image" content="https://oyey.eu/assets/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ktoś z ekipy zaprasza Cię do Oyey">
+  <meta name="twitter:description" content="Karciane gry na domówkę, randkę i rodzinny stół. Pobierz Oyey z kodem znajomego.">
+  <meta name="twitter:image" content="https://oyey.eu/assets/img/og-card.png">
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../assets/img/favicon-180.png">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=13">
+  <link rel="stylesheet" href="../../assets/css/zaproszenie.css?v=1">
+  <script src="../../assets/js/nav.js" defer></script>
+</head>
+<body class="zap">
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="ic-apple" viewBox="0 0 384 512"><path d="M318.7 268c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C71.9 141.1 16 184.6 16 273.5c0 26.3 4.8 53.5 14.4 81.5 12.8 36.9 59 127.2 107.2 125.7 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.8 102.6-119.8-65.2-30.7-61.7-90-61.7-92.9zM255.7 90.8c30.4-36.1 27.7-69 26.8-80.8-26.9 1.6-58 18.4-75.7 39.1-19.5 22.2-31 49.7-28.5 79.1 29.1 2.3 55.7-12.7 77.4-37.4z"/></symbol>
+  </svg>
+
+  <header class="nav">
+    <div class="container">
+      <a class="nav__brand" href="/pl/" aria-label="Oyey, strona główna"><img class="nav__mascot" src="../../assets/img/mascot-smile.png" alt=""><span class="wordmark nav__wordmark">oyey</span></a>
+      <button class="nav__toggle" aria-label="Menu" onclick="document.getElementById('nav-links').classList.toggle('open')">☰</button>
+      <nav class="nav__links" id="nav-links">
+        <a href="/pl/">Start</a>
+        <a href="../../support.html">Pomoc</a>
+        <a href="../../privacy.html">Prywatność</a>
+        <a href="/z/?lang=en" class="lang-switch" id="zap-jezyk" hreflang="en" aria-label="English version">EN</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="zap-hero">
+    <div class="zap-wnetrze">
+      <img class="zap-maskotka" src="../../assets/img/mascot-smile.png" width="112" height="112" alt="">
+
+      <!-- Bez JS albo bez poprawnego kodu w adresie -->
+      <div id="zap-ogolne">
+        <h1 id="zap-ogolne-tytul" data-zly="W tym linku nie ma kodu">Ktoś z ekipy zaprasza Cię do&nbsp;Oyey</h1>
+        <p class="zap-lead" id="zap-ogolne-tekst" data-zly="Poproś znajomego o nowy link albo pobierz Oyey i wpisz jego kod w aplikacji: „Mam kod od znajomego”.">Pobierz Oyey, a potem kliknij w aplikacji „Mam kod od znajomego” i wpisz kod z zaproszenia.</p>
+        <div class="btns" style="justify-content:center">
+          <a class="btn btn--app" href="https://apps.apple.com/app/apple-store/id6793657469?pt=129196735&amp;ct=zaproszenie&amp;mt=8" target="_blank" rel="noopener" aria-label="Pobierz z App Store">
+            <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><use href="#ic-apple"/></svg>
+            <span class="store-txt"><span class="store-sub">Pobierz z</span><span class="store-main">App Store</span></span>
+          </a>
+          <a class="btn-gp" href="https://play.google.com/store/apps/details?id=eu.oyey" target="_blank" rel="noopener">
+            <img class="gp-badge gp-badge--pl" src="../../assets/img/badges/google-play-pl.png" width="646" height="250" alt="Pobierz z Google Play">
+          </a>
+        </div>
+        <p class="zap-uwaga"><a href="/pl/">Więcej o Oyey</a></p>
+      </div>
+
+      <!-- Z poprawnym kodem (pokazuje skrypt) -->
+      <div id="zap-z-kodem" hidden>
+        <h1>Ktoś z ekipy zaprasza Cię do&nbsp;Oyey</h1>
+        <p class="zap-lead">Karciane gry na domówkę, randkę i rodzinny stół. Pobierz Oyey z kodem znajomego i zagraj pierwszą rundę na swoim telefonie. Tak pomożesz zdobyć grę osobie, która Cię zaprosiła.</p>
+        <div class="zap-tablica">
+          <span class="zap-etykieta">Kod znajomego</span>
+          <span class="zap-kod" id="zap-kod"></span>
+        </div>
+
+        <ol class="zap-kroki" id="zap-iphone" hidden>
+          <li><span class="zap-nr">1</span><div>
+            <p>Pobierz Oyey z App Store. Pobranie nic nie kosztuje.</p>
+            <div class="btns">
+              <a class="btn btn--app" href="https://apps.apple.com/app/apple-store/id6793657469?pt=129196735&amp;ct=zaproszenie&amp;mt=8" target="_blank" rel="noopener" aria-label="Pobierz z App Store">
+                <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><use href="#ic-apple"/></svg>
+                <span class="store-txt"><span class="store-sub">Pobierz z</span><span class="store-main">App Store</span></span>
+              </a>
+            </div>
+          </div></li>
+          <li><span class="zap-nr">2</span><div>
+            <p>Wróć tutaj i kliknij „Mam już Oyey”. Kod zapisze się sam.</p>
+            <div class="btns"><a class="btn btn--yellow" id="zap-mam" href="oyey://z/">Mam już Oyey</a></div>
+            <p class="zap-uwaga" id="zap-nie-ma" hidden>Nic się nie stało? Najpierw pobierz Oyey (krok 1) albo zaktualizuj aplikację.</p>
+          </div></li>
+          <li><span class="zap-nr">3</span><div><p>Zagraj pierwszą rundę na swoim telefonie.</p></div></li>
+        </ol>
+
+        <ol class="zap-kroki" id="zap-android" hidden>
+          <li><span class="zap-nr">1</span><div>
+            <p>Pobierz Oyey z Google Play tym przyciskiem. Kod zapisze się sam przy instalacji.</p>
+            <div class="btns">
+              <a class="btn-gp" id="zap-play" href="https://play.google.com/store/apps/details?id=eu.oyey" target="_blank" rel="noopener">
+                <img class="gp-badge gp-badge--pl" src="../../assets/img/badges/google-play-pl.png" width="646" height="250" alt="Pobierz z Google Play">
+              </a>
+            </div>
+          </div></li>
+          <li><span class="zap-nr">2</span><div><p>Otwórz Oyey i zagraj pierwszą rundę.</p></div></li>
+        </ol>
+
+        <div id="zap-komputer" hidden>
+          <p class="zap-lead"><strong>Otwórz to zaproszenie na telefonie.</strong> Zeskanuj kod aparatem telefonu, a strona sama pokaże właściwy sklep.</p>
+          <div class="zap-qr" id="zap-qr" aria-label="Kod QR z tym zaproszeniem"></div>
+        </div>
+
+        <p class="zap-uwaga">Masz już Oyey? Zaktualizuj aplikację, a potem kliknij w niej „Mam kod od znajomego” i wpisz kod.</p>
+        <div class="btns" style="justify-content:center;margin-top:12px">
+          <button class="btn btn--jasny" type="button" id="zap-kopiuj" data-gotowe="Skopiowano ✓">Kopiuj kod</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__legal">
+        <span>© 2026 Oyey · Wszelkie prawa zastrzeżone</span>
+        <span><a href="/pl/">Start</a> · <a href="../../privacy.html">Prywatność</a> · <a href="../../terms.html">Regulamin</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Przeglądarka w aplikacji (TikTok, Instagram, Facebook) nie wpuszcza do App Store -->
+  <div class="tt-panel" id="tt-panel" role="dialog" aria-modal="true" aria-labelledby="tt-tytul">
+    <div class="tt-box">
+      <h3 id="tt-tytul">Otwórz w przeglądarce</h3>
+      <p>Ta przeglądarka nie wpuszcza do App Store. Kliknij <span class="tt-kropki">•••</span> w prawym górnym rogu i wybierz <strong>„Otwórz w przeglądarce"</strong>.</p>
+      <button class="tt-btn" id="tt-kopiuj" type="button" data-gotowe="Skopiowano ✓">Skopiuj link do strony</button>
+      <button class="tt-btn tt-btn--ghost" id="tt-zamknij" type="button">Zamknij</button>
+      <p class="tt-alt">Albo po prostu wpisz <strong>Oyey</strong> w App Store.</p>
+    </div>
+  </div>
+
+  <script src="../../assets/js/kod-qr.js?v=1"></script>
+  <script src="../../assets/js/zaproszenie.js?v=1"></script>
+</body>
+</html>
