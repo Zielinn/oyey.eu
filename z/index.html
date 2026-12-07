@@ -121,7 +121,7 @@
       <!-- Z poprawnym kodem (pokazuje skrypt) -->
       <div id="zap-z-kodem" hidden>
         <h1>Your crew invited you to&nbsp;Oyey</h1>
-        <p class="zap-lead">Card games for parties, dates and family nights. Get Oyey with your friend's code and play your first round on your own phone. That helps the person who invited you earn a game.</p>
+        <p class="zap-lead">Card games for parties, dates and family nights. Get Oyey with your friend's code and play your first round on your own phone. That helps the person who invited you: they can earn a game for every three new players.</p>
         <div class="zap-tablica">
           <span class="zap-etykieta">Your friend's code</span>
           <span class="zap-kod" id="zap-kod"></span>
@@ -142,8 +142,8 @@
             <div class="btns"><a class="btn btn--yellow" id="zap-mam" href="oyey://z/">I already have Oyey</a></div>
             <p class="zap-uwaga" id="zap-nie-ma" hidden>Nothing happened? Get Oyey first (step 1), or update the app.</p>
           </div></li>
-          <li><span class="zap-nr">3</span><div><p>Play your first round on your own phone.</p></div></li>
         </ol>
+        <p class="zap-uwaga" id="zap-iphone-runda" hidden>Then play your first round on your own phone.</p>
 
         <ol class="zap-kroki" id="zap-android" hidden>
           <li><span class="zap-nr">1</span><div>
@@ -162,7 +162,7 @@
           <div class="zap-qr" id="zap-qr" aria-label="QR code with this invite"></div>
         </div>
 
-        <p class="zap-uwaga">Already have Oyey? Update it, then in the app tap “I have a code from a friend” and type the code.</p>
+        <p class="zap-uwaga">The code is for new players: save it within 14 days of first opening Oyey, and each phone counts once. You can also type it in the app: “I have a code from a friend”. <a href="../terms-en.html#polecenia">Rules</a></p>
         <div class="btns" style="justify-content:center;margin-top:12px">
           <button class="btn btn--jasny" type="button" id="zap-kopiuj" data-gotowe="Copied ✓">Copy code</button>
         </div>
@@ -191,6 +191,6 @@
   </div>
 
   <script src="../assets/js/kod-qr.js?v=1"></script>
-  <script src="../assets/js/zaproszenie.js?v=1"></script>
+  <script src="../assets/js/zaproszenie.js?v=2"></script>
 </body>
 </html>

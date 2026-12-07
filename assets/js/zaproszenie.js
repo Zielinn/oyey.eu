@@ -72,6 +72,7 @@
     el('zap-kod').textContent = kod;
     if (IPHONE) {
       pokaz('zap-iphone', true);
+      pokaz('zap-iphone-runda', true);
       var mam = el('zap-mam');
       mam.href = 'oyey://z/' + kod;
       // Bez aplikacji Safari zostaje na stronie (albo pokazuje błąd adresu):

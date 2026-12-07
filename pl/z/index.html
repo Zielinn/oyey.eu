@@ -68,7 +68,7 @@
       <!-- Z poprawnym kodem (pokazuje skrypt) -->
       <div id="zap-z-kodem" hidden>
         <h1>Ktoś z ekipy zaprasza Cię do&nbsp;Oyey</h1>
-        <p class="zap-lead">Karciane gry na domówkę, randkę i rodzinny stół. Pobierz Oyey z kodem znajomego i zagraj pierwszą rundę na swoim telefonie. Tak pomożesz zdobyć grę osobie, która Cię zaprosiła.</p>
+        <p class="zap-lead">Karciane gry na domówkę, randkę i rodzinny stół. Pobierz Oyey z kodem znajomego i zagraj pierwszą rundę na swoim telefonie. Tak pomożesz osobie, która Cię zaprosiła: za trzech nowych graczy może dostać grę.</p>
         <div class="zap-tablica">
           <span class="zap-etykieta">Kod znajomego</span>
           <span class="zap-kod" id="zap-kod"></span>
@@ -89,8 +89,8 @@
             <div class="btns"><a class="btn btn--yellow" id="zap-mam" href="oyey://z/">Mam już Oyey</a></div>
             <p class="zap-uwaga" id="zap-nie-ma" hidden>Nic się nie stało? Najpierw pobierz Oyey (krok 1) albo zaktualizuj aplikację.</p>
           </div></li>
-          <li><span class="zap-nr">3</span><div><p>Zagraj pierwszą rundę na swoim telefonie.</p></div></li>
         </ol>
+        <p class="zap-uwaga" id="zap-iphone-runda" hidden>Potem zagraj pierwszą rundę na swoim telefonie.</p>
 
         <ol class="zap-kroki" id="zap-android" hidden>
           <li><span class="zap-nr">1</span><div>
@@ -109,7 +109,7 @@
           <div class="zap-qr" id="zap-qr" aria-label="Kod QR z tym zaproszeniem"></div>
         </div>
 
-        <p class="zap-uwaga">Masz już Oyey? Zaktualizuj aplikację, a potem kliknij w niej „Mam kod od znajomego” i wpisz kod.</p>
+        <p class="zap-uwaga">Kod działa dla nowych graczy: zapiszesz go w ciągu 14 dni od pierwszego uruchomienia Oyey, a każdy telefon liczy się raz. Możesz go też wpisać w aplikacji: „Mam kod od znajomego”. <a href="../../terms.html#polecenia">Zasady</a></p>
         <div class="btns" style="justify-content:center;margin-top:12px">
           <button class="btn btn--jasny" type="button" id="zap-kopiuj" data-gotowe="Skopiowano ✓">Kopiuj kod</button>
         </div>
@@ -138,6 +138,6 @@
   </div>
 
   <script src="../../assets/js/kod-qr.js?v=1"></script>
-  <script src="../../assets/js/zaproszenie.js?v=1"></script>
+  <script src="../../assets/js/zaproszenie.js?v=2"></script>
 </body>
 </html>
