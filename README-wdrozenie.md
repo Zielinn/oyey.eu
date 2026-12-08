@@ -116,3 +116,18 @@ Dla rynków CZ/DE/SK potrzebne będą tłumaczenia i lokalne wymogi (m.in. Impre
   podgląd linków `assets/img/og-card-swieta.jpg`. Licznik odwiedzin i skrypty bez zmian.
 - Po 26.12: usuń sekcję `#swieta` i link „Święta”/„Christmas” w menu; po sezonie zdejmij klasę `swieta`
   i wróć z `og-card-swieta.jpg` na `og-card.png` (także w `index-en.html`).
+
+## Zaproszenie od znajomego `/z/` (polecenia 1.4.1, gałąź `polecenia-strona`, NIEOPUBLIKOWANE)
+- `z/index.html` (EN, z tym samym przeniesieniem na polski co „/”, cel `/pl/z/`) i `pl/z/index.html` (PL).
+  Wspólny skrypt `assets/js/zaproszenie.js`, styl `assets/css/zaproszenie.css`, koder QR `assets/js/kod-qr.js`
+  (przeniesiony 1:1 z `KodQR.kt` apki na Androida, zgodny bit w bit z `~/Oyey/tests/contract/kod-qr.json`).
+  Projekt: `~/Oyey/docs/1.4.1/3-polecenia.md` §3.9; Worker poleceń: `~/Oyey/server/polecenia/`.
+- Adres z apki: `https://oyey.eu/z/?k=KOD` (6 znaków z alfabetu `ABCDEFGHJKMNPQRSTUVWXYZ23456789`, wielkość liter
+  bez znaczenia). Strona nie pyta żadnego serwera o kod, sprawdza tylko wzór.
+- iPhone: App Store z kampanią `ct=zaproszenie` i przycisk „Mam już Oyey” = `oyey://z/KOD`. Android: Google Play
+  z `referrer=ekipa_KOD` (NIE `oyey_…`: to przedrostek twórców w `KodTworcy.nickZLinku`). Komputer: kod QR strony.
+- Licznik odwiedzin: `ct` ZAWSZE stałe `zaproszenie`, nigdy kod osoby (kod w sumach = dane osobowe). Zdarzenia jak na
+  głównej: `wejscie`, `appstore`, `play`, `kopiuj` (panel przeglądarki w aplikacji). „Kopiuj kod” nie jest liczony.
+- `noindex`, podgląd linku z `og-card.png` (bez sezonu, więc po świętach nic tu nie trzeba zmieniać).
+- ⚠️ Publikować razem z polityką 1.8 (wiersz „Zaproszenie znajomych” w `privacy*.html` przestaje być prawdą: link
+  niesie kod polecający) i dopiero gdy apki w sklepach umieją `oyey://z/` i `ekipa_`. Do tego czasu tylko ta gałąź.

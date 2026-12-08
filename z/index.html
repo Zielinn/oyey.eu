@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+  /* ——— JĘZYK STRONY (ten sam skrypt co na „/”, cel /pl/z/) ———
+     /z/ to zaproszenie po angielsku, polskie jest pod /pl/z/. Przenosimy
+     z całym zapytaniem (?k=KOD) i #kotwicą, gdy: adres ma ?lang=pl; nie przy
+     „Wstecz”/„Dalej”; w tej wizycie czytano polską stronę (sessionStorage
+     oyey_lang); przeglądarka ma polski albo strefę Europe/Warsaw. ?lang=en
+     zostawia angielską. window.oyeyNaPl wyłącza licznik wejścia tutaj. */
+  (function () {
+    var html = document.documentElement;
+    try {
+      var loc = window.location, KLUCZ = 'oyey_lang', wybor = null, reszta = [];
+      var czesci = loc.search.replace(/^\?/, '').split('&');
+      for (var i = 0; i < czesci.length; i++) {
+        if (!czesci[i]) continue;
+        var mLang = /^lang=(en|pl)$/i.exec(czesci[i]);
+        if (mLang) { wybor = mLang[1].toLowerCase(); } else { reszta.push(czesci[i]); }
+      }
+      var zapytanie = reszta.length ? '?' + reszta.join('&') : '';
+      var zSesji = null, zapisany = false, wstecz = false;
+      try {
+        if (wybor) { sessionStorage.setItem(KLUCZ, wybor); zapisany = true; }
+        else { zSesji = sessionStorage.getItem(KLUCZ); }
+      } catch (bladSesji) {}
+      try {
+        var wpis = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+        wstecz = wpis ? (wpis.type === 'back_forward') : !!(performance.navigation && performance.navigation.type === 2);
+      } catch (bladHistorii) {}
+      var naPl = false;
+      if (wybor) {
+        naPl = (wybor === 'pl');
+        if (!naPl && zapisany) { history.replaceState(history.state, '', loc.pathname + zapytanie + loc.hash); }
+      } else if (wstecz) {
+        naPl = false;
+      } else if (zSesji === 'pl' || zSesji === 'en') {
+        naPl = (zSesji === 'pl');
+      } else {
+        var jezyki = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+        for (var j = 0; j < jezyki.length; j++) {
+          if (/^pl/i.test(String(jezyki[j] || ''))) { naPl = true; break; }
+        }
+        if (!naPl) {
+          try { naPl = (Intl.DateTimeFormat().resolvedOptions().timeZone === 'Europe/Warsaw'); } catch (bladStrefy) {}
+        }
+      }
+      if (naPl) {
+        html.style.visibility = 'hidden';
+        setTimeout(function () { html.style.visibility = ''; }, 3000);
+        loc.replace('/pl/z/' + zapytanie + loc.hash);
+        window.oyeyNaPl = true;
+      }
+    } catch (blad) { html.style.visibility = ''; }
+  })();
+  </script>
+  <title>An invite to Oyey</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Your crew invited you to Oyey. Get the app with your friend's code and play your first round.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Oyey">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://oyey.eu/z/">
+  <meta property="og:title" content="Your crew invited you to Oyey">
+  <meta property="og:description" content="Card games for parties, dates and nights with friends. Get Oyey with your friend's code.">
+  <meta property="og:image" content="https://oyey.eu/assets/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Your crew invited you to Oyey">
+  <meta name="twitter:description" content="Card games for parties, dates and nights with friends. Get Oyey with your friend's code.">
+  <meta name="twitter:image" content="https://oyey.eu/assets/img/og-card.png">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/favicon-180.png">
+  <link rel="stylesheet" href="../assets/css/style.css?v=13">
+  <link rel="stylesheet" href="../assets/css/zaproszenie.css?v=1">
+  <script src="../assets/js/nav.js" defer></script>
+</head>
+<body class="zap">
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="ic-apple" viewBox="0 0 384 512"><path d="M318.7 268c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C71.9 141.1 16 184.6 16 273.5c0 26.3 4.8 53.5 14.4 81.5 12.8 36.9 59 127.2 107.2 125.7 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.8 102.6-119.8-65.2-30.7-61.7-90-61.7-92.9zM255.7 90.8c30.4-36.1 27.7-69 26.8-80.8-26.9 1.6-58 18.4-75.7 39.1-19.5 22.2-31 49.7-28.5 79.1 29.1 2.3 55.7-12.7 77.4-37.4z"/></symbol>
+  </svg>
+
+  <header class="nav">
+    <div class="container">
+      <a class="nav__brand" href="/" aria-label="Oyey home"><img class="nav__mascot" src="../assets/img/mascot-smile.png" alt=""><span class="wordmark nav__wordmark">oyey</span></a>
+      <button class="nav__toggle" aria-label="Menu" onclick="document.getElementById('nav-links').classList.toggle('open')">☰</button>
+      <nav class="nav__links" id="nav-links">
+        <a href="/">Home</a>
+        <a href="../support-en.html">Support</a>
+        <a href="../privacy-en.html">Privacy</a>
+        <a href="/pl/z/" class="lang-switch" id="zap-jezyk" hreflang="pl" aria-label="Polish version">PL</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="zap-hero">
+    <div class="zap-wnetrze">
+      <img class="zap-maskotka" src="../assets/img/mascot-smile.png" width="112" height="112" alt="">
+
+      <!-- Bez JS albo bez poprawnego kodu w adresie -->
+      <div id="zap-ogolne">
+        <h1 id="zap-ogolne-tytul" data-zly="This link has no code">Your crew invited you to&nbsp;Oyey</h1>
+        <p class="zap-lead" id="zap-ogolne-tekst" data-zly="Ask your friend for a new link, or get Oyey and type their code in the app: “I have a code from a friend”.">Get Oyey, then in the app tap “I have a code from a friend” and type the code from your invite.</p>
+        <div class="btns" style="justify-content:center">
+          <a class="btn btn--app" href="https://apps.apple.com/app/apple-store/id6793657469?pt=129196735&amp;ct=zaproszenie&amp;mt=8" target="_blank" rel="noopener" aria-label="Download on the App Store">
+            <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><use href="#ic-apple"/></svg>
+            <span class="store-txt"><span class="store-sub">Download on the</span><span class="store-main">App Store</span></span>
+          </a>
+          <a class="btn-gp" href="https://play.google.com/store/apps/details?id=eu.oyey" target="_blank" rel="noopener">
+            <img class="gp-badge gp-badge--en" src="../assets/img/badges/google-play-en.png" width="646" height="250" alt="Get it on Google Play">
+          </a>
+        </div>
+        <p class="zap-uwaga"><a href="/">More about Oyey</a></p>
+      </div>
+
+      <!-- Z poprawnym kodem (pokazuje skrypt) -->
+      <div id="zap-z-kodem" hidden>
+        <h1>Your crew invited you to&nbsp;Oyey</h1>
+        <p class="zap-lead">Card games for parties, dates and nights with friends. Get Oyey with your friend's code and play your first round on your own phone. That helps the person who invited you: they can earn a game for every three new players. Oyey is for adults only.</p>
+        <div class="zap-tablica">
+          <span class="zap-etykieta">Your friend's code</span>
+          <span class="zap-kod" id="zap-kod"></span>
+        </div>
+
+        <ol class="zap-kroki" id="zap-iphone" hidden>
+          <li><span class="zap-nr">1</span><div>
+            <p>Get Oyey from the App Store. It's free to download.</p>
+            <div class="btns">
+              <a class="btn btn--app" href="https://apps.apple.com/app/apple-store/id6793657469?pt=129196735&amp;ct=zaproszenie&amp;mt=8" target="_blank" rel="noopener" aria-label="Download on the App Store">
+                <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><use href="#ic-apple"/></svg>
+                <span class="store-txt"><span class="store-sub">Download on the</span><span class="store-main">App Store</span></span>
+              </a>
+            </div>
+          </div></li>
+          <li><span class="zap-nr">2</span><div>
+            <p>Come back here and tap “I already have Oyey”. The code saves itself.</p>
+            <div class="btns"><a class="btn btn--yellow" id="zap-mam" href="oyey://z/">I already have Oyey</a></div>
+            <p class="zap-uwaga" id="zap-nie-ma" hidden>Nothing happened? Get Oyey first (step 1), or update the app.</p>
+          </div></li>
+        </ol>
+        <p class="zap-uwaga" id="zap-iphone-runda" hidden>Then play your first round on your own phone.</p>
+
+        <ol class="zap-kroki" id="zap-android" hidden>
+          <li><span class="zap-nr">1</span><div>
+            <p>Get Oyey from Google Play with this button. The code saves itself when the app installs.</p>
+            <div class="btns">
+              <a class="btn-gp" id="zap-play" href="https://play.google.com/store/apps/details?id=eu.oyey" target="_blank" rel="noopener">
+                <img class="gp-badge gp-badge--en" src="../assets/img/badges/google-play-en.png" width="646" height="250" alt="Get it on Google Play">
+              </a>
+            </div>
+          </div></li>
+          <li><span class="zap-nr">2</span><div><p>Open Oyey and play your first round.</p></div></li>
+        </ol>
+
+        <div id="zap-komputer" hidden>
+          <p class="zap-lead"><strong>Open this invite on your phone.</strong> Scan the code with your phone's camera and the page will show the right store.</p>
+          <div class="zap-qr" id="zap-qr" aria-label="QR code with this invite"></div>
+        </div>
+
+        <p class="zap-uwaga">The code is for new players: save it within 14 days of first opening Oyey, and each phone counts once. You can also type it in the app: “I have a code from a friend”. <a href="../terms-en.html#polecenia">Rules</a></p>
+        <div class="btns" style="justify-content:center;margin-top:12px">
+          <button class="btn btn--jasny" type="button" id="zap-kopiuj" data-gotowe="Copied ✓">Copy code</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__legal">
+        <span>© 2026 Oyey · All rights reserved</span>
+        <span><a href="/">Home</a> · <a href="../privacy-en.html">Privacy</a> · <a href="../terms-en.html">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Przeglądarka w aplikacji (TikTok, Instagram, Facebook) nie wpuszcza do App Store -->
+  <div class="tt-panel" id="tt-panel" role="dialog" aria-modal="true" aria-labelledby="tt-tytul">
+    <div class="tt-box">
+      <h3 id="tt-tytul">Open in your browser</h3>
+      <p>This browser won't let you reach the App Store. Tap <span class="tt-kropki">•••</span> in the top right and choose <strong>"Open in browser"</strong>.</p>
+      <button class="tt-btn" id="tt-kopiuj" type="button" data-gotowe="Copied ✓">Copy page link</button>
+      <button class="tt-btn tt-btn--ghost" id="tt-zamknij" type="button">Close</button>
+      <p class="tt-alt">Or just search for <strong>Oyey</strong> in the App Store.</p>
+    </div>
+  </div>
+
+  <script src="../assets/js/kod-qr.js?v=1"></script>
+  <script src="../assets/js/zaproszenie.js?v=2"></script>
+</body>
+</html>
